@@ -155,6 +155,3 @@ Authentication 객체의 Principal을 가져오는 과정에서 기존에는 use
 </details>
 
 <br/>
-
-## 7. 회고 / 느낀점
-[최종 프로젝트 회고](https://enyo9rt.notion.site/2a998f14fa654b89962a366b86e74473)
